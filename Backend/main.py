@@ -2,7 +2,7 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 from typing import List, Dict, Optional
 import uvicorn
-from algorithm import (
+from Trading_Algo.algorithm import (
     get_mean_reversion_signals,
     get_stock_recommendations,
     get_markets,
